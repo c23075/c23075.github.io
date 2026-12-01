@@ -1,0 +1,26 @@
+# One entry per project, in the order you want them shown.
+# featured: true puts it on the home page too. Every field except name and summary is optional.
+
+- name: Cairnward
+  summary: >-
+    A local privacy gateway for AI clients and agents on one person's machine: model
+    gateway, egress proxy, policy engine, audit log, transcript vault and MCP proxy.
+  role: Sole author
+  tech: [Python, Rust, SQLCipher, MCP]
+  repo: https://github.com/c23075/cairnward
+  featured: true
+
+- name: Example project
+  summary: >-
+    One or two sentences on what it does and why it matters. Lead with the outcome:
+    what problem it solved, for whom, and anything you can measure.
+  role: Lead developer
+  tech: [TypeScript, PostgreSQL]
+  repo: https://github.com/c23075/example
+  demo: https://example.com
+  featured: true
+
+- name: Another project
+  summary: A smaller project. Delete these examples once you've added your own.
+  tech: [Go]
+  repo: https://github.com/c23075/another

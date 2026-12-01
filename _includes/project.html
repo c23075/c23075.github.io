@@ -1,0 +1,15 @@
+<article class="project">
+  <h3>{{ include.p.name }}</h3>
+  <p>{{ include.p.summary }}</p>
+  <p class="meta">
+    {% if include.p.role %}{{ include.p.role }}{% if include.p.tech %} · {% endif %}{% endif %}
+    {% if include.p.tech %}{{ include.p.tech | join: ", " }}{% endif %}
+  </p>
+  {% if include.p.repo or include.p.demo or include.p.writeup %}
+  <p class="links">
+    {% if include.p.repo %}<a href="{{ include.p.repo }}">Code</a>{% endif %}
+    {% if include.p.demo %}<a href="{{ include.p.demo }}">Live</a>{% endif %}
+    {% if include.p.writeup %}<a href="{{ include.p.writeup | relative_url }}">Write-up</a>{% endif %}
+  </p>
+  {% endif %}
+</article>

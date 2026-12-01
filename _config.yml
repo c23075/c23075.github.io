@@ -1,0 +1,30 @@
+# Site settings. Edit these first. Restart `jekyll serve` after changing this file.
+title: Your Name
+tagline: Software engineer · privacy, security and developer tools
+description: Portfolio, articles and resume of Your Name.
+url: https://c23075.github.io
+baseurl: ""
+
+author:
+  name: Your Name
+  email: you@example.com          # shown on the site; use an address you're happy to publish
+  github: c23075
+  linkedin: your-linkedin-handle  # the part after linkedin.com/in/; leave empty to hide
+  location: City, Country
+
+# Optional: put a PDF at assets/resume.pdf and set this to true to show a download link.
+resume_pdf: false
+
+permalink: /articles/:year/:title/
+timezone: UTC
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
