@@ -9,7 +9,7 @@ disclosure: "Written with Claude as a research and drafting assistant."
 pdf: /assets/papers/proofs-machines-and-understanding.pdf
 ---
 
-<details class="toc" markdown="1">
+<details class="toc" id="contents" markdown="1">
 <summary>Contents</summary>
 
 * TOC

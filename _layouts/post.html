@@ -13,3 +13,22 @@ layout: default
   {{ content }}
 </article>
 <p class="no-print"><a href="{{ '/articles/' | relative_url }}">← All articles</a></p>
+<a href="#contents" class="to-contents no-print" id="to-contents" hidden>↑ Contents</a>
+<script>
+  (function () {
+    var button = document.getElementById('to-contents');
+    var toc = document.getElementById('contents');
+    if (!button || !toc) return;
+    button.hidden = false;
+    function update() { button.classList.toggle('show', window.scrollY > 600); }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+    button.addEventListener('click', function (event) {
+      event.preventDefault();
+      toc.open = true;
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      toc.querySelector('summary').focus({ preventScroll: true });
+      toc.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    });
+  })();
+</script>
