@@ -1,5 +1,5 @@
 # Site settings. Edit these first. Restart `jekyll serve` after changing this file.
-title: Lian Ann Chin
+title: Lian Ann (Bryan) Chin
 tagline: Final-year BEng student in AI Technologies at Xiamen University Malaysia
 description: Projects and articles by Lian Ann (Bryan) Chin, a final-year BEng AI Technologies student at Xiamen University Malaysia.
 url: https://c23075.github.io
@@ -22,6 +22,13 @@ timezone: Asia/Kuala_Lumpur
 
 kramdown:
   toc_levels: 2..3
+
+# Link-preview image for every page (1200x630); a page can set its own image: in front matter.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og-image.png
 
 plugins:
   - jekyll-feed

@@ -1,5 +1,6 @@
 ---
 layout: default
+title: Lian Ann (Bryan) Chin
 ---
 
 # {{ site.author.name }}{% if site.author.nickname %} <span class="nickname">({{ site.author.nickname }})</span>{% endif %}
