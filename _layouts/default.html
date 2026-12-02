@@ -11,7 +11,7 @@
   <header class="site-header">
     <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav>
-      {% assign nav = "/projects/|Projects,/articles/|Articles,/resume/|Resume" | split: "," %}
+      {% if site.show_resume %}{% assign nav = "/projects/|Projects,/articles/|Articles,/resume/|Resume" | split: "," %}{% else %}{% assign nav = "/projects/|Projects,/articles/|Articles" | split: "," %}{% endif %}
       {% for item in nav %}
         {% assign parts = item | split: "|" %}
         <a href="{{ parts[0] | relative_url }}"{% if page.url contains parts[0] %} aria-current="page"{% endif %}>{{ parts[1] }}</a>

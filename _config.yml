@@ -1,22 +1,27 @@
 # Site settings. Edit these first. Restart `jekyll serve` after changing this file.
-title: Your Name
-tagline: Software engineer · privacy, security and developer tools
-description: Portfolio, articles and resume of Your Name.
+title: Lian Ann Chin
+tagline: Final-year BEng student in AI Technologies at Xiamen University Malaysia
+description: Projects and articles by Lian Ann (Bryan) Chin, a final-year BEng AI Technologies student at Xiamen University Malaysia.
 url: https://c23075.github.io
 baseurl: ""
 
 author:
-  name: Your Name
-  email: you@example.com          # shown on the site; use an address you're happy to publish
+  name: Lian Ann Chin
+  nickname: Bryan
+  email: chin23075@gmail.com      # shown on the site
   github: c23075
-  linkedin: your-linkedin-handle  # the part after linkedin.com/in/; leave empty to hide
-  location: City, Country
+  linkedin: lian-ann-chin-875a09231  # the part after linkedin.com/in/; leave empty to hide
 
+# The resume is hidden from the menu and home page until show_resume is true.
+show_resume: false
 # Optional: put a PDF at assets/resume.pdf and set this to true to show a download link.
 resume_pdf: false
 
 permalink: /articles/:year/:title/
-timezone: UTC
+timezone: Asia/Kuala_Lumpur
+
+kramdown:
+  toc_levels: 2..3
 
 plugins:
   - jekyll-feed

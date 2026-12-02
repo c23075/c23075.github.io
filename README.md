@@ -11,11 +11,10 @@ GitHub Pages on every push to `main`. No build step or Actions workflow to maint
 | Home page intro | `index.md` |
 | Projects | `_data/projects.yml` (`featured: true` also shows it on the home page) |
 | Articles | add `_posts/YYYY-MM-DD-title.md` (see the sample post) |
-| Resume | `resume.md`; optionally add `assets/resume.pdf` and set `resume_pdf: true` |
+| Resume | `resume.md`, then set `show_resume: true` in `_config.yml` (hidden until then); optionally add `assets/resume.pdf` and set `resume_pdf: true` |
+| Diagrams in articles | SVGs in `_includes/diagrams/`, placed with `{% include diagrams/<name>.svg %}` |
+| Article PDFs | `assets/papers/`; link one from a post with `pdf:` in its front matter |
 | Look | `assets/style.css` |
-
-Before sharing: replace every `Your Name`, `you@example.com` and example project, and delete
-the sample post.
 
 ## Publish
 

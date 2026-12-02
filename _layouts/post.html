@@ -1,12 +1,15 @@
 ---
 layout: default
 ---
-<article>
+<article class="post">
   <h1>{{ page.title }}</h1>
   <p class="meta">
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+    {{ site.author.name }} ·
+    <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.updated %}Last updated {% endif %}{{ page.date | date: "%-d %B %Y" }}</time>
     {% if page.tags.size > 0 %} · {{ page.tags | join: ", " }}{% endif %}
   </p>
+  {% if page.disclosure %}<p class="meta disclosure">{{ page.disclosure }}</p>{% endif %}
+  {% if page.pdf %}<p class="no-print"><a class="button" href="{{ page.pdf | relative_url }}">Download PDF</a></p>{% endif %}
   {{ content }}
 </article>
-<p><a href="{{ '/articles/' | relative_url }}">← All articles</a></p>
+<p class="no-print"><a href="{{ '/articles/' | relative_url }}">← All articles</a></p>

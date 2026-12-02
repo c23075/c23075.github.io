@@ -1,5 +1,6 @@
 # One entry per project, in the order you want them shown.
 # featured: true puts it on the home page too. Every field except name and summary is optional.
+# Links: repo (code), demo (live site), writeup (an article on this site, e.g. /articles/2026/...).
 
 - name: Cairnward
   summary: >-
@@ -10,17 +11,11 @@
   repo: https://github.com/c23075/cairnward
   featured: true
 
-- name: Example project
+- name: "Proofs, Machines and Understanding"
   summary: >-
-    One or two sentences on what it does and why it matters. Lead with the outcome:
-    what problem it solved, for whom, and anything you can measure.
-  role: Lead developer
-  tech: [TypeScript, PostgreSQL]
-  repo: https://github.com/c23075/example
-  demo: https://example.com
+    A review of AI's role in mathematical discovery: where AI already speeds up search,
+    checking and formalisation, and what it has not yet shown it can do.
+  role: AI-assisted research review
+  tech: [Literature review, Lean, AI agents]
+  writeup: /articles/2026/proofs-machines-and-understanding/
   featured: true
-
-- name: Another project
-  summary: A smaller project. Delete these examples once you've added your own.
-  tech: [Go]
-  repo: https://github.com/c23075/another
