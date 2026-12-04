@@ -13,7 +13,7 @@ description: >-
 <p class="lede">A local privacy and security gateway for AI agents and chat apps, for one person on one machine.</p>
 
 <p class="meta">Sole author · Python, Rust, SQLCipher, MCP · Apache-2.0 · v0.1.0 (early)</p>
-<p class="meta disclosure">Built with Claude as a coding assistant.</p>
+<p class="meta disclosure">I designed it and directed the work; Claude wrote much of the code.</p>
 
 <p class="actions">
   <a class="button" href="https://github.com/c23075/cairnward">Code on GitHub</a>
