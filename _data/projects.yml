@@ -7,7 +7,7 @@
     A local privacy and security gateway for AI agents and chat apps. It enforces your
     policy on every model call, tool call and network connection, with OS sandboxing,
     egress allow-lists and human approvals, and keeps a tamper-evident audit log.
-  role: Sole author
+  role: Sole author, built with Claude as a coding assistant
   tech: [Python, Rust, SQLCipher, MCP]
   page: /projects/cairnward/
   repo: https://github.com/c23075/cairnward

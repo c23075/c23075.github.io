@@ -13,6 +13,7 @@ description: >-
 <p class="lede">A local privacy and security gateway for AI agents and chat apps, for one person on one machine.</p>
 
 <p class="meta">Sole author · Python, Rust, SQLCipher, MCP · Apache-2.0 · v0.1.0 (early)</p>
+<p class="meta disclosure">Built with Claude as a coding assistant.</p>
 
 <p class="actions">
   <a class="button" href="https://github.com/c23075/cairnward">Code on GitHub</a>
@@ -67,7 +68,7 @@ This is the first release (v0.1.0) and isn't ready to rely on yet.
 
 - It has been tested on one Linux machine. On Windows it is meant to run in WSL2, which hasn't
   been tried on a real machine yet.
-- It was built with AI coding assistants. It has not had an independent security review.
+- Much of the code was written by Claude. It has not had an independent security review.
 - Some parts have only been tested against stand-ins, not the real services: remote backups,
   hosted model providers and remote MCP servers.
 
