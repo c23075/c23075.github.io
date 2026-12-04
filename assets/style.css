@@ -99,15 +99,18 @@ img { max-width: 100%; height: auto; }
 .toc ul { padding-left: 1.2rem; margin: 0.5rem 0; }
 .toc li { margin: 0.15rem 0; }
 .toc { scroll-margin-top: 1rem; }
-.to-contents {
+.float-actions {
   position: fixed; right: 1rem; bottom: 1rem; z-index: 10;
+  display: flex; gap: 0.5rem; pointer-events: none;
+}
+.float-button {
   padding: 0.55rem 0.9rem; border-radius: 999px;
   background: var(--fg); color: var(--bg); text-decoration: none;
   font-size: 0.9rem; font-weight: 600; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
-  opacity: 0; pointer-events: none; transition: opacity 0.2s;
+  opacity: 0; visibility: hidden; transition: opacity 0.2s, visibility 0.2s;
 }
-.to-contents.show { opacity: 1; pointer-events: auto; }
-.to-contents:focus-visible { opacity: 1; pointer-events: auto; outline: 2px solid var(--link); outline-offset: 2px; }
+.float-button.show { opacity: 1; visibility: visible; pointer-events: auto; }
+.float-button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 .diagram { margin: 1.5rem 0; padding: 0.75rem; background: #fff; border: 1px solid var(--rule); border-radius: 6px; overflow-x: auto; }
 .diagram svg { display: block; margin: 0 auto; height: auto; }
 .diagram.wide svg { min-width: 900px; }

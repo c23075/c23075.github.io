@@ -34,5 +34,40 @@
     {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>{% endif %}
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
   </footer>
+
+  <div class="float-actions no-print">
+    {% if content contains 'id="contents"' %}<a href="#contents" class="float-button" id="to-contents">↑ Contents</a>{% endif %}
+    <a href="#" class="float-button" id="to-top">↑ Top</a>
+  </div>
+  <script>
+    (function () {
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var top = document.getElementById('to-top');
+      var contentsButton = document.getElementById('to-contents');
+      var toc = document.getElementById('contents');
+      function update() {
+        var scrolled = window.scrollY > 600;
+        var long = document.documentElement.scrollHeight > window.innerHeight * 2;
+        top.classList.toggle('show', scrolled && long);
+        if (contentsButton) contentsButton.classList.toggle('show', scrolled && !!toc);
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+      top.addEventListener('click', function (event) {
+        event.preventDefault();
+        document.querySelector('.site-title').focus({ preventScroll: true });
+        window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+      });
+      if (contentsButton && toc) {
+        contentsButton.addEventListener('click', function (event) {
+          event.preventDefault();
+          toc.open = true;
+          toc.querySelector('summary').focus({ preventScroll: true });
+          toc.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
