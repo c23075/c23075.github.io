@@ -1,12 +1,14 @@
 <article class="project">
-  <h3>{{ include.p.name }}</h3>
+  {% assign link = include.p.page | default: include.p.writeup %}
+  <h3>{% if link %}<a href="{{ link | relative_url }}">{{ include.p.name }}</a>{% else %}{{ include.p.name }}{% endif %}</h3>
   <p>{{ include.p.summary }}</p>
   <p class="meta">
     {% if include.p.role %}{{ include.p.role }}{% if include.p.tech %} · {% endif %}{% endif %}
     {% if include.p.tech %}{{ include.p.tech | join: ", " }}{% endif %}
   </p>
-  {% if include.p.repo or include.p.demo or include.p.writeup %}
+  {% if include.p.page or include.p.repo or include.p.demo or include.p.writeup %}
   <p class="links">
+    {% if include.p.page %}<a href="{{ include.p.page | relative_url }}">Details</a>{% endif %}
     {% if include.p.repo %}<a href="{{ include.p.repo }}">Code</a>{% endif %}
     {% if include.p.demo %}<a href="{{ include.p.demo }}">Live</a>{% endif %}
     {% if include.p.writeup %}<a href="{{ include.p.writeup | relative_url }}">Write-up</a>{% endif %}

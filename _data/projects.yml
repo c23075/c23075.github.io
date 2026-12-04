@@ -1,13 +1,15 @@
 # One entry per project, in the order you want them shown.
 # featured: true puts it on the home page too. Every field except name and summary is optional.
-# Links: repo (code), demo (live site), writeup (an article on this site, e.g. /articles/2026/...).
+# Links: page (a page on this site, the title links to it), repo (code), demo (live site), writeup (an article on this site, e.g. /articles/2026/...).
 
 - name: Cairnward
   summary: >-
-    A local privacy gateway for AI clients and agents on one person's machine: model
-    gateway, egress proxy, policy engine, audit log, transcript vault and MCP proxy.
+    A local privacy and security gateway for AI agents and chat apps. It enforces your
+    policy on every model call, tool call and network connection, with OS sandboxing,
+    egress allow-lists and human approvals, and keeps a tamper-evident audit log.
   role: Sole author
   tech: [Python, Rust, SQLCipher, MCP]
+  page: /projects/cairnward/
   repo: https://github.com/c23075/cairnward
   featured: true
 
